@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iman Hakimi e-portfolio</title>
+<meta name="claude:search" content="A student e-portfolio for a computer network security degree. It has sections on career exploration, a selected career, future trends, a skills gap table, a development plan, reflection, evidence and references. It uses a dark charcoal grey page with slowly drifting dots joined by faint lines in the background.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Outfit:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: one narrow reading column of translucent cards over a dark charcoal grey page with drifting dots joined by faint lines. */
+:root{--bg:#2a2d32;--ink:#e8ebee;--muted:#a2abb3;--accent:#8cc4d6;--hl:#7fdcc8;--line:#474c54;--card:rgba(42,45,50,.78);--ph-bg:#463b14;--ph-ink:#f3dc8a;--display:'Outfit',system-ui,sans-serif;--body:'IBM Plex Sans',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:linear-gradient(165deg,#34373d 0%,#2a2d32 55%,#222529 100%);background-color:var(--bg);background-attachment:fixed;color:var(--ink);font:16px/1.65 var(--body)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<style>
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.top{position:sticky;top:0;z-index:5;background:var(--card);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top nav{max-width:920px;margin:0 auto;padding:0 16px;display:flex;gap:4px;overflow-x:auto;white-space:nowrap}
+.top a{display:block;padding:14px 10px;color:var(--muted);text-decoration:none;font-size:14px}
+.top a:hover,.top a:focus-visible{color:var(--accent);outline:none;box-shadow:inset 0 -2px 0 var(--accent)}
+.wrap{position:relative;z-index:1;max-width:920px;margin:0 auto;padding:0 16px 64px}
+.hero{padding:56px 0 24px;display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+.hero .txt{flex:1 1 320px;min-width:0}
+.hero img.me{width:168px;height:192px;object-fit:cover;object-position:center top;border-radius:12px;border:1px solid var(--line);box-shadow:0 0 0 4px var(--card)}
+.shield{display:inline-block;vertical-align:-8px;margin-right:8px;color:var(--accent)}
+.shield .ring{transform-origin:16px 16px;animation:ping 3.2s ease-out infinite}
+@keyframes ping{0%{transform:scale(.7);opacity:.7}100%{transform:scale(1.5);opacity:0}}
+.hero p.kicker{margin:0 0 8px;font:500 13px var(--mono);color:var(--accent);letter-spacing:.04em}
+.hero h1{margin:0 0 12px;font:600 clamp(30px,6vw,48px)/1.1 var(--display);text-wrap:balance}
+.hero p.lead{margin:0;max-width:60ch;color:var(--muted)}
+</style>
+<header class="top">
+  <nav aria-label="Sections">
+    <a href="#about">About</a><a href="#careers">Careers</a><a href="#selected">My career</a><a href="#future">Future</a><a href="#skills">Skills</a><a href="#plan">Plan</a><a href="#reflection">Reflection</a><a href="#evidence">Evidence</a><a href="#references">References</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+<div class="wrap">
+<section class="hero">
+  <img class="me" src="photo.jpg" alt="Portrait of Muhammad Iman Hakimi bin Adnan" width="168" height="192">
+  <div class="txt">
+  <p class="kicker"><svg class="shield" width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="ring" cx="16" cy="16" r="12"/><path d="M16 6l8 3v6.5c0 5-3.4 8.4-8 10-4.6-1.6-8-5-8-10V9z"/><path d="M12.5 16l2.6 2.6 4.6-4.8"/></svg>E-PORTFOLIO · DRAFT, 18 DEC 2026</p>
+  <h1>Muhammad Iman Hakimi bin Adnan</h1>
+  <p class="lead">A computer network security student who learns by simulating and testing networks, and now wants to learn how to keep real ones safe.</p>
+  </div>
+</section>
+<style>
+section.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:28px 24px;margin:20px 0}
+section.card h2{display:flex;align-items:baseline;gap:12px;margin:0 0 16px;font:600 26px/1.2 var(--display)}
+section.card h2 span{font:500 13px var(--mono);color:var(--accent)}
+section.card h3{margin:24px 0 8px;font:600 18px var(--display)}
+section.card p,section.card li{max-width:68ch}
+section.card ul,section.card ol{padding-left:20px}
+.ph{background:var(--ph-bg);color:var(--ph-ink);padding:1px 5px;border-radius:4px;font:500 .88em var(--mono)}
+.scroll{overflow-x:auto;margin:12px 0}
+table{border-collapse:collapse;width:100%;min-width:720px;font-size:14.5px}
+th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+th{background:color-mix(in srgb,var(--accent) 10%,transparent);font-weight:600}
+a{color:var(--accent)}
+.note{color:var(--muted);font-size:14.5px}
+.fig{border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin:10px 0}
+.fig b{display:block;margin-bottom:4px}
+.fig .cap{color:var(--muted);font-size:14.5px;margin:4px 0 0}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:20px 32px;margin-top:22px}
+@media (max-width:640px){.cols{grid-template-columns:1fr}}
+.label{margin:0 0 8px;font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--hl)}
+.short{list-style:none;padding:0!important;margin:0}
+.short li{padding:3px 0 3px 18px;position:relative}
+.short li::before{content:"";position:absolute;left:0;top:.95em;width:8px;height:2px;background:var(--accent)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0!important;margin:0}
+.tags li{border:1px solid var(--line);border-radius:999px;padding:3px 12px;font:500 13px var(--mono)}
+.roles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:16px 0}
+@media (max-width:760px){.roles{grid-template-columns:1fr}}
+.role{border:1px solid var(--line);border-radius:10px;padding:18px}
+.role.pick{border-color:var(--accent)}
+.role h3{margin:0 0 4px;font:600 18px var(--display)}
+.role .pickTag{display:inline-block;margin-bottom:8px;font:500 11px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.role .label{margin:14px 0 2px}
+.role p{margin:0}
+.flow{max-width:720px;margin:16px 0 4px}
+.step{display:flex;gap:16px;align-items:flex-start;border:1px solid var(--line);border-radius:10px;padding:14px 18px;background:rgba(255,255,255,.03)}
+.step.last{border-color:var(--accent)}
+.step .n{flex:none;width:30px;height:30px;border-radius:50%;border:1px solid var(--accent);color:var(--accent);font:500 13px var(--mono);display:grid;place-items:center}
+.step .label{margin:0 0 2px}
+.step p{margin:0}
+.arrow{display:flex;justify-content:center;padding:6px 0;color:var(--accent);animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0);opacity:.45}50%{transform:translateY(4px);opacity:1}}
+.mm{position:relative;display:flex;align-items:center;gap:48px;margin:18px 0 6px}
+.mm-lines{position:absolute;left:0;top:0;pointer-events:none;overflow:visible}
+.mm-lines .ln{fill:none;stroke:var(--line);stroke-width:1.5;transition:stroke .25s}
+.mm-lines .ln.on{stroke:var(--hl);stroke-width:2;stroke-dasharray:6 5;animation:flow 1.4s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-22}}
+.mm .node{position:relative;z-index:1;border:1px solid var(--line);border-radius:10px;padding:10px 14px;background:rgba(42,45,50,.9)}
+.mm .root{flex:none;width:150px;text-align:center;border-color:var(--hl);border-radius:999px;padding:18px 12px;font:600 17px/1.25 var(--display);box-shadow:0 0 0 6px rgba(127,220,200,.08)}
+.mm-branches{flex:1;display:flex;flex-direction:column;gap:12px;min-width:0}
+.branch{display:flex;align-items:center;gap:40px;cursor:pointer}
+.branch:focus-visible{outline:2px solid var(--hl);outline-offset:4px;border-radius:10px}
+.branch .goal{flex:0 0 36%;font-weight:600;transition:border-color .25s,background .25s}
+.branch .act{flex:1;font-size:14px;color:var(--muted);transition:border-color .25s,color .25s}
+.branch .num{font:500 12px var(--mono);color:var(--hl);margin-right:8px}
+.branch.on .goal{border-color:var(--hl);background:rgba(127,220,200,.14)}
+.branch.on .act{border-color:var(--hl);color:var(--ink)}
+@media (max-width:700px){
+  .mm{flex-direction:column;align-items:stretch;gap:18px}
+  .mm .root{align-self:center}
+  .mm-lines{display:none}
+  .branch{flex-direction:column;align-items:stretch;gap:6px;border-left:2px solid var(--line);padding-left:14px}
+  .branch.on{border-left-color:var(--hl)}
+  .branch .goal{flex:none}
+}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:9px 18px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.03);color:var(--ink);text-decoration:none;font:500 14px var(--mono);cursor:pointer;transition:border-color .2s,color .2s,background .2s}
+.btn:hover,.btn:focus-visible{border-color:var(--hl);color:var(--hl);background:rgba(127,220,200,.08);outline:none}
+.btn.primary{border-color:var(--hl);color:var(--hl)}
+.email{margin:0;font:500 clamp(18px,4vw,24px) var(--display);word-break:break-all}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin:10px 0 4px;align-items:start}
+.gallery figure{margin:0;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:rgba(255,255,255,.03)}
+.gallery img{display:block;width:100%;height:auto}
+.gallery figcaption{padding:10px 12px;font-size:14px;color:var(--muted)}
+</style>
+
+<section class="card" id="about">
+  <h2><span>01</span>Who I am</h2>
+  <p>I'm Iman, from Kuala Terengganu. I finished a Diploma in Science Computer at UniSZA (CGPA 3.39) and am now taking a Bachelor of Computer Science (Computer Network Security) there, semester 2025/2026.</p>
+  <p>My diploma final year project was FutbolaStream, a football ticketing system built with Java and MySQL. I also spent 5 months in IT support at HeitechPadu Berhad.</p>
+  <div class="cols">
+    <div>
+      <p class="label">What interests me</p>
+      <ul class="short"><li>Firewalls</li><li>Cloud computing</li><li>Ethical hacking</li></ul>
+    </div>
+    <div>
+      <p class="label">Work I enjoy</p>
+      <p>Building things and working in a team.</p>
+      <p class="label" style="margin-top:18px">Where I'm heading</p>
+      <p>Network Security Engineer, with Cloud Security Engineer and Business Analyst as other options.</p>
+    </div>
+    <div style="grid-column:1/-1">
+      <p class="label">Skills I have now</p>
+      <ul class="tags"><li>OMNeT++</li><li>Java</li><li>HTML</li><li>Wireshark</li><li>Nmap</li><li>Kali Linux</li><li>Bahasa Melayu</li><li>English</li></ul>
+    </div>
+  </div>
+  <div class="btns"><a class="btn" href="https://github.com/jaeekmy10">GitHub ↗</a><a class="btn primary" href="#contact">Contact me ↓</a></div>
+</section>
+
+<section class="card" id="careers">
+  <h2><span>02</span>Career exploration</h2>
+  <p>Three roles I compared.</p>
+  <div class="roles">
+    <div class="role pick">
+      <span class="pickTag">My choice</span>
+      <h3>Network Security Engineer</h3>
+      <p>Protects networks with firewalls, VPNs and monitoring.</p>
+      <p class="label">Technical skills</p><p>Networking, firewalls, VPN, Linux</p>
+      <p class="label">Personal skills</p><p>Attention to detail, clear reporting</p>
+      <p class="label">Certifications</p><p>CompTIA Network+, Security+, Cisco CCNA</p>
+    </div>
+    <div class="role">
+      <span class="pickTag" style="visibility:hidden">.</span>
+      <h3>Cloud Security Engineer</h3>
+      <p>Secures systems and settings on cloud platforms.</p>
+      <p class="label">Technical skills</p><p>AWS or Azure, access management, scripting</p>
+      <p class="label">Personal skills</p><p>Problem-solving, teamwork</p>
+      <p class="label">Certifications</p><p>AWS Cloud Practitioner, Microsoft AZ-900</p>
+    </div>
+    <div class="role">
+      <span class="pickTag" style="visibility:hidden">.</span>
+      <h3>Business Analyst</h3>
+      <p>Turns business needs into clear requirements.</p>
+      <p class="label">Technical skills</p><p>Requirements, process modelling, basic SQL</p>
+      <p class="label">Personal skills</p><p>Communication, presentation</p>
+      <p class="label">Certifications</p><p>ECBA, CCBA (IIBA)</p>
+    </div>
+  </div>
+  <p class="note">I have not taken any of these certifications yet. I also considered freelance developer, but it is closer to software development than to my network security degree.</p>
+</section>
+
+<section class="card" id="selected">
+  <h2><span>03</span>My selected career: Network Security Engineer</h2>
+  <p class="label">Why I chose it</p>
+  <ul class="short">
+    <li>It matches my degree in Computer Network Security.</li>
+    <li>I enjoy firewalls and building things hands-on.</li>
+    <li>It leaves cloud security open as my next step.</li>
+  </ul>
+  <div class="cols">
+    <div>
+      <p class="label">How it connects to me</p>
+      <ul class="short">
+        <li>Courses: Penetration Testing, High Performance Computing, Network Simulation</li>
+        <li>Team project: network simulation with OMNeT++</li>
+        <li>Internship: 5 months in IT support</li>
+      </ul>
+    </div>
+    <div>
+      <p class="label">What the work involves</p>
+      <ul class="short">
+        <li>Setting up firewalls, VPNs and access rules</li>
+        <li>Monitoring traffic and logs</li>
+        <li>Fixing weaknesses and handling incidents</li>
+        <li>Writing clear reports</li>
+      </ul>
+    </div>
+  </div>
+  <p class="label" style="margin-top:22px">What employers ask for</p>
+  <p>An Allied Search advertisement for a Cyber Security Engineer asks for 3 years of experience and Azure security skills. I do not have that yet, so cloud security is part of my plan.</p>
+  <p class="label" style="margin-top:22px">Why it matters</p>
+  <p>Secure networks keep banks, hospitals, schools and online services running, and people's data safe.</p>
+</section>
+
+<section class="card" id="future">
+  <h2><span>04</span>Future prospects</h2>
+  <p>Three changes that could affect my career. Numbers in brackets match the references.</p>
+  <div class="roles">
+    <div class="role">
+      <h3>Cloud misconfiguration</h3>
+      <p class="label">What is changing</p>
+      <p>Wrong settings caused 45% of critical cloud incidents in a 2026 SANS survey [1]. Another 2026 report found weak access management in up to 98% of cloud environments [2].</p>
+      <p class="label">Effect on my career</p>
+      <p>I will need to check firewall and access rules in the cloud, not only set them up.</p>
+      <p class="label">Skills that matter more</p>
+      <p>Cloud networking, access management, scripting</p>
+    </div>
+    <div class="role">
+      <h3>Post-quantum encryption</h3>
+      <p class="label">What is changing</p>
+      <p>NIST published its first post-quantum standards in August 2024 [3] and a transition plan in October 2026 [4].</p>
+      <p class="label">Effect on my career</p>
+      <p>VPNs and other encrypted links will need to move to the new algorithms.</p>
+      <p class="label">Skills that matter more</p>
+      <p>How TLS and VPN encryption work, reading NIST standards</p>
+    </div>
+    <div class="role">
+      <h3>Skills over headcount</h3>
+      <p class="label">What is changing</p>
+      <p>In ISC2's 2025 study of 16,029 professionals, skills mattered more than extra staff [5], and 30% could not find people with critical skills [6].</p>
+      <p class="label">Effect on my career</p>
+      <p>Employers look for proven skills, so labs and projects matter.</p>
+      <p class="label">Skills that matter more</p>
+      <p>Hands-on labs, cloud security, continuous learning [7]</p>
+    </div>
+  </div>
+</section>
+
+<section class="card" id="skills">
+  <h2><span>05</span>Skills and gaps</h2>
+  <p>My own self-assessment against what the role needs.</p>
+  <div class="scroll"><table style="min-width:860px">
+    <thead><tr><th>Career requirement</th><th>My level</th><th>Evidence</th><th>Gap</th><th>How I can improve</th></tr></thead>
+    <tbody>
+      <tr><td>Networking fundamentals (TCP/IP, routing, switching)</td><td>Intermediate</td><td>Network simulation course</td><td>Real-hardware experience</td><td>Build a small lab with real or virtual devices</td></tr>
+      <tr><td>Firewalls and VPN configuration</td><td>Intermediate</td><td>Lab configuration</td><td>Mostly limited to lab settings</td><td>Configure an open-source firewall and document it</td></tr>
+      <tr><td>Linux command line</td><td>Intermediate</td><td>Kali Linux</td><td>Server administration</td><td>Practise daily in a virtual machine</td></tr>
+      <tr><td>Programming and scripting</td><td>Intermediate</td><td>FutbolaStream (Java, MySQL) and HTML</td><td>Not yet used for security automation</td><td>Write a small log or port checker script</td></tr>
+      <tr><td>Security tools</td><td>Intermediate</td><td>Wireshark and Nmap on Linux</td><td>Few real incidents analysed</td><td>Do guided capture-and-analysis labs</td></tr>
+      <tr><td>Cloud security</td><td>Beginner</td><td>None yet</td><td>No hands-on cloud work</td><td>Take a free cloud fundamentals course and a small lab</td></tr>
+      <tr><td>Troubleshooting and IT support</td><td>Intermediate</td><td>Internship: log monitoring and notebook configuration</td><td>Mostly user support</td><td>Trace network faults in my lab</td></tr>
+      <tr><td>Teamwork</td><td>Intermediate</td><td>Group projects: OMNeT++, ShieldFlow, SecureGen</td><td>Leading larger teams</td><td>Take a defined role in a team lab or competition</td></tr>
+      <tr><td>Communication and reporting</td><td>Intermediate</td><td>Presentations and professional communication</td><td>Incident reporting</td><td>Write short lab reports</td></tr>
+      <tr><td>Professional knowledge (certifications)</td><td>Beginner</td><td>None yet</td><td>No certification yet</td><td>Study for one entry-level certification</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="card" id="plan">
+  <h2><span>06</span>Development plan</h2>
+  <p>This plan uses free tools and fits around my studies. Tap a goal to follow its branch.</p>
+  <div class="mm" id="mm">
+    <svg class="mm-lines" aria-hidden="true"></svg>
+    <div class="node root">My development plan</div>
+    <div class="mm-branches">
+      <div class="branch" tabindex="0"><div class="node goal"><span class="num">01</span>Build a practical network lab</div><div class="node act">Install free virtualisation software and build a small virtual network with two or three machines</div></div>
+      <div class="branch" tabindex="0"><div class="node goal"><span class="num">02</span>Gain firewall experience</div><div class="node act">Configure a free open-source firewall in the lab, set rules and test them</div></div>
+      <div class="branch" tabindex="0"><div class="node goal"><span class="num">03</span>Strengthen Linux skills</div><div class="node act">Practise the command line for a set time each week in a virtual machine</div></div>
+      <div class="branch" tabindex="0"><div class="node goal"><span class="num">04</span>Learn traffic analysis</div><div class="node act">Capture and read traffic with a free analyser in the lab</div></div>
+      <div class="branch" tabindex="0"><div class="node goal"><span class="num">05</span>Link programming with security</div><div class="node act">Write a small script, such as a log or port checker</div></div>
+      <div class="branch" tabindex="0"><div class="node goal"><span class="num">06</span>Learn cloud security basics</div><div class="node act">Complete a free cloud fundamentals course and a small hands-on lab</div></div>
+      <div class="branch" tabindex="0"><div class="node goal"><span class="num">07</span>Prepare for one entry-level certification</div><div class="node act">Check the official exam objectives and fees, then study with free materials</div></div>
+      <div class="branch" tabindex="0"><div class="node goal"><span class="num">08</span>Keep my portfolio current</div><div class="node act">Add each new lab or certificate with a caption</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="card" id="reflection">
+  <h2><span>07</span>Reflection</h2>
+  <div class="flow">
+    <div class="step"><span class="n">1</span><div><p class="label">What I learned</p><p>The role covers firewalls, monitoring, incidents and reports, and cloud settings are now part of it.</p></div></div>
+    <div class="arrow" aria-hidden="true"><svg width="22" height="26" viewBox="0 0 22 26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 2v20"/><path d="M4 15l7 7 7-7"/></svg></div>
+    <div class="step"><span class="n">2</span><div><p class="label">How my view changed</p><p>It widened from firewalls and VPNs to include cloud settings, monitoring and reporting.</p></div></div>
+    <div class="arrow" aria-hidden="true"><svg width="22" height="26" viewBox="0 0 22 26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 2v20"/><path d="M4 15l7 7 7-7"/></svg></div>
+    <div class="step"><span class="n">3</span><div><p class="label">What helps me</p><p>OMNeT++ simulation, Wireshark and Nmap practice, Java, and my IT support internship.</p></div></div>
+    <div class="arrow" aria-hidden="true"><svg width="22" height="26" viewBox="0 0 22 26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 2v20"/><path d="M4 15l7 7 7-7"/></svg></div>
+    <div class="step"><span class="n">4</span><div><p class="label">My biggest gap</p><p>Cloud security, where I am still a beginner, and experience on real networks.</p></div></div>
+    <div class="arrow" aria-hidden="true"><svg width="22" height="26" viewBox="0 0 22 26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 2v20"/><path d="M4 15l7 7 7-7"/></svg></div>
+    <div class="step last"><span class="n">5</span><div><p class="label">My first step</p><p>Build a small virtual network lab and write it up with screenshots, within 3 weeks.</p></div></div>
+  </div>
+</section>
+
+<section class="card" id="evidence">
+  <h2><span>08</span>Evidence</h2>
+  <p class="note"><b>Privacy check before publishing:</b> hide phone numbers, IC numbers, emails, student IDs and other people's details in every image.</p>
+  <h3>FutbolaStream, diploma final year project</h3>
+  <div class="gallery">
+    <figure><img src="futbolastream.jpg" alt="Home page of the FutbolaStream ticket website with a stadium photo and a Best Ticket Service banner" loading="lazy"><figcaption>Home page of FutbolaStream, a football ticketing system built with Java and MySQL. It shows I can build a working system.</figcaption></figure>
+  </div>
+  <h3>Group projects</h3>
+  <div class="gallery">
+    <figure><img src="omnet.jpg" alt="OMNeT++ simulation window with 100 mobile hosts and a console showing AODV routing metrics" loading="lazy"><figcaption>OMNeT++ simulation of 100 mobile nodes using AODV routing, with 69.6% packet delivery. It shows network simulation skills.</figcaption></figure>
+    <figure><img src="securegen.jpg" alt="SecureGen password generator page with length slider and character options" loading="lazy"><figcaption>SecureGen, a password generator with a Python backend that builds passwords from chosen rules.</figcaption></figure>
+    <figure><img src="shieldflow.jpg" alt="ShieldFlow security overview dashboard listing failed login alerts" loading="lazy"><figcaption>ShieldFlow, a demo dashboard that flags repeated failed logins. It shows I can work in a team on security tools.</figcaption></figure>
+  </div>
+  <h3>Internship at HeitechPadu Berhad (IT support)</h3>
+  <div class="gallery">
+    <figure><img src="intern-server-room.jpg" alt="Server room with network racks and blue cables during an internship visit" loading="lazy"><figcaption>Server room visit during my internship. It shows I saw real network equipment at work.</figcaption></figure>
+    <figure><img src="intern-lunch.jpg" alt="Lunch at a restaurant table with colleagues during the internship" loading="lazy"><figcaption>Lunch with my colleagues during the internship. It shows I worked as part of a team.</figcaption></figure>
+  </div>
+  <h3>Job advertisement: Cyber Security Engineer (Allied Search)</h3>
+  <div class="gallery">
+    <figure><img src="ad.jpg" alt="Allied Search job advertisement for a Cyber Security Engineer requiring 3 years of experience and Azure security skills" loading="lazy"><figcaption>Real job requirements that I compare my skills with. It asks for 3 years of experience and Azure security skills.</figcaption></figure>
+  </div>
+  <p class="note">I only add evidence I can show.</p>
+</section>
+
+<section class="card" id="references">
+  <h2><span>09</span>References</h2>
+  <p class="note">Accessed 18 December 2026.</p>
+  <ol>
+    <li>Infosecurity Magazine. <a href="https://www.infosecurity-magazine.com/news/cloud-security-maturity-lags-sans/">Cloud Security Maturity Lags Despite Widespread Adoption, SANS Warns</a> (2026 SANS Cloud Security Survey).</li>
+    <li>Help Net Security (14 August 2026). <a href="https://www.helpnetsecurity.com/2026/08/14/intruder-cloud-misconfiguration-trends-report/">Weak IAM affects up to 98% of cloud environments</a> (Intruder, 2026 Cloud Security Index).</li>
+    <li>NIST. <a href="https://csrc.nist.gov/Projects/Post-Quantum-Cryptography/Post-Quantum-Cryptography-Standardization?data1=v2">Post-Quantum Cryptography Standardization</a>.</li>
+    <li>NIST (October 2026). <a href="https://nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography">NIST Report Provides Guidelines for Transition to Post-Quantum Cryptography Standards</a> (NIST IR 8547).</li>
+    <li>ISC2 (4 December 2025). <a href="https://www.isc2.org/Insights/2025/12/ISC2-publishes-2025-cybersecurity-workforce-study">ISC2 publishes 2025 Cybersecurity Workforce Study</a>.</li>
+    <li>MeriTalk. <a href="https://meritalk.com/articles/isc2-report-cyber-experts-say-they-need-skills-more-than-headcount/">ISC2 report: cyber experts say they need skills more than headcount</a>.</li>
+    <li>ISC2 (April 2026). <a href="https://www.isc2.org/insights/2026/04/cloud-security-research-deep-dive">Cloud security research deep dive</a>.</li>
+  </ol>
+</section>
+
+<section class="card" id="contact">
+  <h2><span>10</span>Contact me</h2>
+  <p>If you would like to talk about my portfolio or a job opportunity, you can reach me here.</p>
+  <p class="label" style="margin-top:20px">Email</p>
+  <p class="email" id="emailText">imanhakimix@gmail.com</p>
+  <div class="btns">
+    <a class="btn primary" href="mailto:imanhakimix@gmail.com">Email me ↗</a>
+    <button class="btn" id="copyEmail" type="button">Copy email</button>
+    <a class="btn" href="https://github.com/jaeekmy10">GitHub ↗</a>
+  </div>
+  <p class="note" id="copyNote" style="min-height:1.5em;margin-top:12px"></p>
+</section>
+</div>
+
+<script>
+(function(){
+  var cv=document.getElementById('bg'),cx=cv.getContext('2d'),dots=[],packets=[],last=0,W=0,H=0,dpr=Math.min(window.devicePixelRatio||1,2);
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var LINK=120,TINT=['#aab3bb','#8f99a2','#8cc4d6'];
+  function make(){return{x:Math.random()*W,y:Math.random()*H,r:.7+Math.random()*1.3,c:TINT[Math.floor(Math.random()*3)],vx:.05+Math.random()*.16,vy:(Math.random()-.5)*.06,ph:Math.random()*6.283,sp:.0006+Math.random()*.001};}
+  function size(){
+    W=window.innerWidth;H=window.innerHeight;
+    cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);
+    var n=Math.max(24,Math.min(70,Math.round(W*H/22000)));
+    while(dots.length<n)dots.push(make());
+    dots.length=n;
+  }
+  function draw(t){
+    cx.clearRect(0,0,W,H);
+    cx.lineWidth=1;cx.strokeStyle='#aab3bb';
+    for(var i=0;i<dots.length;i++){
+      for(var j=i+1;j<dots.length;j++){
+        var dx=dots[i].x-dots[j].x,dy=dots[i].y-dots[j].y,d=Math.sqrt(dx*dx+dy*dy);
+        if(d<LINK){cx.globalAlpha=(1-d/LINK)*.16;cx.beginPath();cx.moveTo(dots[i].x,dots[i].y);cx.lineTo(dots[j].x,dots[j].y);cx.stroke();}
+      }
+    }
+    for(var k=0;k<dots.length;k++){
+      var s=dots[k];cx.globalAlpha=.3+.3*(.5+.5*Math.sin(t*s.sp+s.ph));
+      cx.fillStyle=s.c;cx.beginPath();cx.arc(s.x,s.y,s.r,0,6.283);cx.fill();
+    }
+    cx.fillStyle='#8cc4d6';
+    for(var m=0;m<packets.length;m++){
+      var q=packets[m],px=q.a.x+(q.b.x-q.a.x)*q.p,py=q.a.y+(q.b.y-q.a.y)*q.p;
+      cx.globalAlpha=.18;cx.beginPath();cx.arc(px,py,6,0,6.283);cx.fill();
+      cx.globalAlpha=.9;cx.beginPath();cx.arc(px,py,2.2,0,6.283);cx.fill();
+    }
+  }
+  function spawn(){
+    var a=dots[Math.floor(Math.random()*dots.length)],near=[];
+    for(var i=0;i<dots.length;i++){
+      var b=dots[i];if(b===a)continue;
+      var dx=a.x-b.x,dy=a.y-b.y;
+      if(dx*dx+dy*dy<LINK*LINK)near.push(b);
+    }
+    if(near.length&&packets.length<5)packets.push({a:a,b:near[Math.floor(Math.random()*near.length)],p:0,v:.012+Math.random()*.01});
+  }
+  function step(t){
+    for(var i=0;i<dots.length;i++){
+      var s=dots[i];s.x+=s.vx;s.y+=s.vy;
+      if(s.x>W+6){s.x=-6;s.y=Math.random()*H;}
+      if(s.y<-6)s.y=H+6;else if(s.y>H+6)s.y=-6;
+    }
+    if(t-last>1100){last=t;spawn();}
+    for(var m=packets.length-1;m>=0;m--){packets[m].p+=packets[m].v;if(packets[m].p>=1)packets.splice(m,1);}
+    draw(t);requestAnimationFrame(step);
+  }
+  size();draw(0);
+  window.addEventListener('resize',function(){packets.length=0;size();draw(0);});
+  if(!reduce)requestAnimationFrame(step);
+})();
+</script>
+<script>
+(function(){
+  var mm=document.getElementById('mm');if(!mm)return;
+  var svg=mm.querySelector('.mm-lines'),root=mm.querySelector('.root'),branches=Array.prototype.slice.call(mm.querySelectorAll('.branch')),lines=[],cur=0,NS='http://www.w3.org/2000/svg';
+  function mk(d){var p=document.createElementNS(NS,'path');p.setAttribute('d',d);p.setAttribute('class','ln');svg.appendChild(p);return p;}
+  function draw(){
+    while(svg.firstChild)svg.removeChild(svg.firstChild);lines=[];
+    var box=mm.getBoundingClientRect();
+    svg.setAttribute('width',box.width);svg.setAttribute('height',box.height);svg.setAttribute('viewBox','0 0 '+box.width+' '+box.height);
+    if(getComputedStyle(svg).display==='none')return;
+    var r=root.getBoundingClientRect(),x1=r.right-box.left,y1=r.top+r.height/2-box.top;
+    branches.forEach(function(b,i){
+      var g=b.querySelector('.goal').getBoundingClientRect(),a=b.querySelector('.act').getBoundingClientRect();
+      var x2=g.left-box.left,y2=g.top+g.height/2-box.top,x3=g.right-box.left,x4=a.left-box.left,m=(x1+x2)/2;
+      lines.push([mk('M'+x1+' '+y1+' C'+m+' '+y1+' '+m+' '+y2+' '+x2+' '+y2),mk('M'+x3+' '+y2+' L'+x4+' '+y2)]);
+    });
+    mark();
+  }
+  function mark(){
+    branches.forEach(function(b,i){
+      var on=i===cur;b.classList.toggle('on',on);
+      if(lines[i])lines[i].forEach(function(l){l.classList.toggle('on',on);});
+    });
+  }
+  function pick(i){cur=i;mark();}
+  branches.forEach(function(b,i){
+    b.addEventListener('click',function(){pick(i);});
+    b.addEventListener('mouseenter',function(){pick(i);});
+    b.addEventListener('focus',function(){pick(i);});
+    b.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(i);}});
+  });
+  draw();
+  window.addEventListener('resize',draw);
+  window.addEventListener('load',draw);
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(draw);
+})();
+</script>
+<script>
+(function(){
+  var btn=document.getElementById('copyEmail'),note=document.getElementById('copyNote'),txt=document.getElementById('emailText');
+  if(!btn)return;
+  function say(m){note.textContent=m;}
+  btn.addEventListener('click',function(){
+    var mail=txt.textContent.trim();
+    try{
+      navigator.clipboard.writeText(mail).then(function(){say('Email copied.');},function(){sel();});
+    }catch(e){sel();}
+    function sel(){
+      try{var r=document.createRange();r.selectNodeContents(txt);var g=window.getSelection();g.removeAllRanges();g.addRange(r);say('Email selected. Copy it with your keyboard.');}catch(e){say('Copy it from above: '+mail);}
+    }
+  });
+})();
+</script>
+</body>
+</html>
